@@ -1,0 +1,12 @@
+📊 Complete Tech Stack
+Layer        ||       Technology
+1.Language     ||       Python 
+2.Ml algorithm  ||    Random Forest(scikit-learn)
+3.NLP          ||     TF-IDF Vectorizer(scikit-learn)
+4.Calibration    || CalibratedClassifierCV
+5.Frontend       ||  streamlit
+6.Charts         ||  Ploty 
+7.Confusion Matrix || Matplotlin+seaborn
+8.Database     ||  SQLite3
+9.MOdel Storage || Joblib(.pkl files)
+10.Dataset       || Combined Phishing Email Dataset(82,500 emails.)

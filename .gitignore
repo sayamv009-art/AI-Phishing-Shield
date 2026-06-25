@@ -1,0 +1,7 @@
+phishing_model.pkl
+tfidf_vectorizer.pkl
+feedback.db
+__pycache__/
+*.pyc
+.streamlit/
+files/
